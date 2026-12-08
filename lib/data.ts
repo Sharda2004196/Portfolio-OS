@@ -158,7 +158,7 @@ export const PORTFOLIO_DATA = {
         "A multi-agent AI Interviewer built on Google ADK — a root agent with question-generation and evaluation agents mounted as tools. Supports five interview modes (topic, custom questions, resume, uploaded docs, web/YouTube links) grounded by Pinecone RAG, adapts difficulty after every answer and scores each one 0-10 with the overall computed deterministically in code, and streams turns over FastAPI WebSockets to a Next.js client, closing with a hire verdict and a downloadable PDF study report.",
       status: "Live",
       github: "https://github.com/Sharda2004196/Interview-IQ",
-      demo: "https://interviewiq-frontend-pxp5.onrender.com/",
+      demo: "https://interview-iq-omega-beryl.vercel.app/",
       openToContributions: true,
       tags: ["AI", "Agentic", "Google ADK", "Interview"]
     },
@@ -172,7 +172,7 @@ export const PORTFOLIO_DATA = {
       isDesktopApp: true,
       openToContributions: true,
       tags: ["AI", "Agentic", "Desktop", "Voice"]
-    }
+    },
   ] as Project[],
 
   // Public repos that are open to contributions but are not featured projects.
@@ -185,6 +185,14 @@ export const PORTFOLIO_DATA = {
         "A standalone Chrome/Edge extension (Manifest V3, vanilla JS) that rewrites rough ideas into structured engineering prompts — Role, Task, Context, Constraints, Output Format — using Gemini 2.5 Flash, with a bring-your-own-key model and no backend or telemetry.",
       github: "https://github.com/Sharda2004196/Prompt-Enhancer-Extension",
       tags: ["Browser Extension", "Gemini", "Vanilla JS", "MV3"]
+    },
+    {
+      id: "pulsify",
+      title: "Pulsify",
+      description:
+        "A lightweight Android Dynamic Island built with Kotlin and Jetpack Compose — a pill overlay above the status bar that grows into banners and cards for notifications, calls, media, charging, timers, navigation and live activities, plus a customizable idle card with clock, calendar, device stats and focus timer. Offline by design: no analytics or cloud services, and the only network access is an optional GitHub release check.",
+      github: "https://github.com/Sharda2004196/Pulsify",
+      tags: ["Android", "Kotlin", "Jetpack Compose", "MIT"]
     }
   ] as OpenSourceRepo[],
 

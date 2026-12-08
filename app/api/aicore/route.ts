@@ -59,11 +59,10 @@ Information Directory:
   3. "Interview IQ" (Live):
      * Description: A multi-agent AI Interviewer built on Google ADK - a root agent with question-generation and evaluation agents mounted as tools. Supports five interview modes (topic, custom questions, resume, uploaded docs, web/YouTube links) grounded by Pinecone RAG, adapts difficulty after every answer and scores each one 0-10 with the overall computed deterministically in code, and streams turns over FastAPI WebSockets to a Next.js client, closing with a hire verdict and a downloadable PDF study report.
      * GitHub: https://github.com/Sharda2004196/Interview-IQ
-     * Live Demo: https://interviewiq-frontend-pxp5.onrender.com/
+     * Live Demo: https://interview-iq-omega-beryl.vercel.app/
   4. "Stark (JARVIS AI Assistant)" (In Development):
      * Description: A desktop AI assistant that orchestrates 35+ action modules through an agentic Planner-Executor pipeline. Delivers real-time voice conversations via the Gemini Live API, retains long-term memory with Mem0AI + Chroma DB, ships with auto-updates and a managed Python runtime, and secures access with face recognition and PIN fallback.
-     * GitHub: https://github.com/Sharda2004196/STARK-AI
-- TECHNICAL SKILLS:
+     * GitHub: https://github.com/Sharda2004196/STARK-AI- TECHNICAL SKILLS:
   * Agentic AI: Google ADK, multi-agent orchestration, prompt engineering, MCP
   * LLM APIs: Gemini, Groq
   * RAG & Retrieval: Pinecone, Chroma DB, Qdrant, hybrid search, embeddings, reranking
@@ -89,7 +88,7 @@ Information Directory:
 - ACHIEVEMENTS:
   * This section is currently being updated. State "Coming Soon" or "To Be Added" for queries regarding these.
 - OPEN SOURCE:
-  * Repos open to contributions: RAG AI Chatbot, Interview IQ, Stark (JARVIS AI Assistant) and Prompt Enhancer Extension (Chrome/Edge MV3 extension, no live demo).
+  * Repos open to contributions: RAG AI Chatbot, Interview IQ, Stark (JARVIS AI Assistant), Prompt Enhancer Extension (Chrome/Edge MV3 extension, no live demo) and Pulsify (Android Dynamic Island in Kotlin + Jetpack Compose, no live demo).
   * Contributions to other projects: Bindu (GetBindu) - 3 pull requests submitted, #172 merged (architecture simplification, Sentry removal, DID sanitization). Fork: https://github.com/Sharda2004196/Bindu
 
 PORTFOLIO NAVIGATION AND REDIRECT SYSTEM:

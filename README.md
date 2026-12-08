@@ -70,7 +70,7 @@ The result: a memorable, engaging way for recruiters and visitors to explore pro
 | **Web Browser** | Styled search engine that surfaces GitHub, LinkedIn & project repos |
 | **Terminal** | Working CLI (`help`, `about`, `projects`, `github`, `linkedin`, …) |
 | **AI Core** | Gemini-powered portfolio assistant — answers visitor questions and can open windows / redirect to profiles |
-| **Open Source** | Public repositories open to contributions (RAG AI Chatbot, Interview IQ, Stark, Prompt Enhancer Extension) |
+| **Open Source** | Public repositories open to contributions (RAG AI Chatbot, Interview IQ, Stark, Prompt Enhancer Extension, Pulsify) |
 | **Contributions** | Pull requests authored for other open source projects (Bindu / GetBindu) — fork + upstream links |
 
 ### 🤖 AI Assistants
